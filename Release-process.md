@@ -1,5 +1,6 @@
 Steps to take to build a new release.
 
+1. Make sure all issues are fixed for this release, committed and pushed
 1. Update the version in 'release.json'
 1. Commit the change
 1. Push the commit
