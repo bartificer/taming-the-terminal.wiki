@@ -23,5 +23,7 @@ Book is published using Apple Books Publishing Portal and is tied to Allison She
     * Even though the book is free, they like a sample file so we have submitted the entire book as the sample. 
 1. Choose an "updated cover image..."
     * Only necessary if the cover changes - which it might since we're changing the logo to a more modern, flat design
+
+## Other steps
 1. tweet new release?
 1. send out new newsletter?
