@@ -18,10 +18,10 @@
 ## Steps to update the book in Apple Book Store
 Book is published using Apple Books Publishing Portal and is tied to Allison Sheridan's Apple ID [authors.apple.com/...](https://authors.apple.com/epub-upload/start#update-upload)
 1. Choose "Previously submitted book"
-2. Choose an "updated book file..."
-3. Choose an "updated sample file..."
+1. Choose an "updated book file..."
+1. Choose an "updated sample file..."
     * Even though the book is free, they like a sample file so we have submitted the entire book as the sample. 
-4. Choose an "updated cover image..."
+1. Choose an "updated cover image..."
     * Only necessary if the cover changes - which it might since we're changing the logo to a more modern, flat design
-* tweet new release?
-* send out new newsletter?
+1. tweet new release?
+1. send out new newsletter?
