@@ -27,6 +27,6 @@ Final steps:
 * fix the schedule
 * commit and push the workflow file
 * fix the problem
-* commit and push the problem to activate the new version of the workflow
+* commit and push the problem to activate the new version of the workflow (and fix the problem)
 
 
