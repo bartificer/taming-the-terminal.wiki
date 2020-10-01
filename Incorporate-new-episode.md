@@ -8,7 +8,7 @@
   - [ ] add to final location @NosillaCast
 - [ ] include chapter in the book @hepabolu
 - [ ] fix audio section @hepabolu
-- [ ] add the audio url to the publish/* files @hepabolu
+- [ ] add the audio url to the publish/mp3-files file @hepabolu
 - [ ] generate QR code and update files @hepabolu
 - [ ] fix the header and the variables include @hepabolu
 - [ ] first run of proofreading to fix code blocks, checking if all images are visible, fix oddities in markup @hepabolu
