@@ -1,5 +1,5 @@
 Welcome to the taming-the-terminal wiki!
 
-This wiki contains instructions on how to update and process the book.
+All instructions are in the files in the root of the project.
 
 This wiki does not contain tutorial information.
